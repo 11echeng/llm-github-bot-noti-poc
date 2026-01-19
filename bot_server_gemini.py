@@ -32,7 +32,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 BOT_NAME = "data-gov-bot"
 
 # =============================================================================
-# GEMINI API
+# GEMINI APId
 # =============================================================================
 def setup_gemini():
     """Configure Gemini API."""
