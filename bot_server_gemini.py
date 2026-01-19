@@ -18,18 +18,17 @@ import json
 import hashlib
 from datetime import datetime
 import google.generativeai as genai
-
+import os
 app = FastAPI(title="Data Governance Bot POC")
 
 # =============================================================================
 # CONFIGURATION - UPDATE THESE!
 # =============================================================================
-GITHUB_TOKEN = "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"  # Your GitHub token (ghp_xxx)
-GITHUB_OWNER = "11echeng"
-GITHUB_REPO = "llm-github-bot-noti-poc"  # Your test repo name (e.g., "data-gov-poc")
+GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
+GITHUB_OWNER = os.getenv("GITHUB_OWNER", "11echeng")
+GITHUB_REPO = os.getenv("GITHUB_REPO", "")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 
-GEMINI_API_KEY = "AIzaSyBpl3Jb_gcGVR3uZ9wXQvTQ9731HM5L-0I"  # Your Gemini API key from https://aistudio.google.com/app/apikey
-#AIzaSyBYuASTAPRllY3EuKW9ZT-pDBbJoR4C7ZE
 BOT_NAME = "data-gov-bot"
 
 # =============================================================================
