@@ -19,6 +19,10 @@ import hashlib
 from datetime import datetime
 import google.generativeai as genai
 import os
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 app = FastAPI(title="Data Governance Bot POC")
 
 # =============================================================================
